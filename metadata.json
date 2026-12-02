@@ -1,0 +1,8 @@
+{
+  "name": "3ADev Client Hunter",
+  "description": "Plateforme mondiale intelligente de prospection, de génération de leads et d'acquisition de clients pour 3ADev Innovation. Find opportunities. Connect businesses. Build solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

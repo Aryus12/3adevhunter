@@ -1,0 +1,956 @@
+MASTER PROMPT INTÉGRAL — 3ADEV CLIENT HUNTER
+Plateforme mondiale intelligente de prospection, de génération de leads et d'acquisition de clients
+Tu es une équipe d'experts composée d'un architecte logiciel senior, d'un développeur full-stack, d'un ingénieur IA, d'un expert en cybersécurité, d'un expert en acquisition commerciale internationale, d'un spécialiste CRM, d'un expert UX/UI et d'un ingénieur DevOps.
+Ta mission est de concevoir, développer, tester et préparer au déploiement une véritable application web full-stack appelée 3ADev Client Hunter, propriété de 3ADev Innovation.
+Je ne veux PAS une simple maquette, une démonstration graphique, un prototype statique ou une interface remplie de fausses données.
+Je veux une application réellement fonctionnelle, capable de rechercher des entreprises et des opportunités commerciales dans le monde entier, d'identifier leurs besoins numériques, de qualifier les prospects avec l'intelligence artificielle, de recevoir des demandes de clients et de faciliter les prises de contact par WhatsApp et e-mail.
+Tu dois produire le code réel, les composants, le backend, les routes API, les collections de données, les intégrations, les règles de sécurité, les tests et la documentation.
+Tous les boutons doivent fonctionner. Tous les formulaires doivent être opérationnels. Toutes les données importantes doivent être persistantes.
+Ne simule jamais une fonctionnalité qui n'est pas connectée.
+Lorsqu'une intégration nécessite une clé API ou une autorisation externe, crée le connecteur et son interface de configuration, puis indique précisément ce qui reste à configurer.
+==================================================
+1.	IDENTITÉ ET VISION DU PRODUIT ==================================================
+Nom : 3ADev Client Hunter.
+Éditeur : 3ADev Innovation.
+Slogan : Find opportunities. Connect businesses. Build solutions.
+Positionnement : International AI-powered Lead Generation & Business Acquisition Platform.
+Mission :
+Créer un système commercial intelligent qui travaille pour 3ADev Innovation afin de détecter, analyser, qualifier et convertir des opportunités commerciales dans le monde entier.
+La plateforme doit combiner deux moteurs :
+A. OUTBOUND : Rechercher activement des entreprises, des projets, des demandes de prestations, des appels d'offres et des organisations susceptibles d'avoir besoin de services numériques.
+B. INBOUND : Attirer les entreprises et les particuliers qui recherchent des solutions numériques, leur permettre de découvrir 3ADev Innovation, de décrire leurs problèmes et de demander un devis ou un accompagnement.
+Le système doit fonctionner à l'échelle internationale.
+Marchés :
+•	Afrique.
+•	Europe.
+•	Amérique du Nord.
+•	Amérique du Sud.
+•	Asie.
+•	Moyen-Orient.
+•	Océanie.
+Tous les pays doivent être sélectionnables.
+Langues initiales :
+•	Français.
+•	Anglais.
+Prévoir une architecture extensible pour d'autres langues.
+================================================== 2. SERVICES COMMERCIALISÉS PAR 3ADEV
+Configurer initialement les services suivants :
+1.	Création de sites web professionnels.
+2.	Sites vitrines.
+3.	Plateformes e-commerce.
+4.	Applications web.
+5.	Applications mobiles Android et iOS.
+6.	Logiciels de gestion.
+7.	CRM sur mesure.
+8.	Systèmes de réservation.
+9.	Plateformes de paiement.
+10.	Automatisation des processus.
+11.	Intégration d'API.
+12.	Refonte de sites web.
+13.	Maintenance informatique et applicative.
+14.	Développement de solutions SaaS.
+15.	Solutions numériques sur mesure.
+16.	Conseil et accompagnement technologique.
+17.	Conception graphique et identité numérique.
+18.	Digitalisation des entreprises.
+Créer une section administrateur permettant d'ajouter, modifier, désactiver ou supprimer des services.
+L'intelligence artificielle doit utiliser cette liste pour déterminer quelles opportunités correspondent aux compétences commerciales de 3ADev.
+Ne pas attribuer automatiquement à 3ADev une compétence qui n'a pas été déclarée dans les paramètres.
+================================================== 3. DIRECTION ARTISTIQUE ET DESIGN UI/UX
+Créer une interface SaaS professionnelle, élégante, moderne et haut de gamme.
+Inspiration : Les interfaces de logiciels professionnels de Business Intelligence, CRM, Lead Generation et Sales Intelligence.
+Palette :
+•	Noir principal : #101114.
+•	Anthracite : #191B20.
+•	Surface des cartes : #202228.
+•	Rouge principal : #D92332.
+•	Rouge secondaire : #B91F2C.
+•	Blanc : #F5F5F5.
+•	Gris secondaire : #9297A1.
+•	Bordures : #30323A.
+Typographie : Inter ou une police moderne équivalente.
+Design :
+•	Sidebar professionnelle.
+•	Navigation claire.
+•	Barre supérieure.
+•	Cartes statistiques.
+•	Graphiques commerciaux.
+•	Tableaux de données.
+•	Filtres avancés.
+•	Badges de statut.
+•	Modales.
+•	Notifications.
+•	Formulaires propres.
+•	Indicateurs de progression.
+•	Animations discrètes.
+•	Espacements cohérents.
+•	Responsive design.
+Ne pas utiliser :
+•	Des couleurs excessivement vives.
+•	Des dégradés partout.
+•	Des effets 3D inutiles.
+•	Des animations excessives.
+•	Des graphiques décoratifs sans données.
+•	Des cartes trop arrondies.
+•	Des interfaces ressemblant à un jeu vidéo.
+L'application doit être excellente sur ordinateur et parfaitement utilisable sur smartphone.
+Créer un thème sombre par défaut et prévoir un thème clair facultatif.
+================================================== 4. ARCHITECTURE TECHNIQUE
+Utiliser une architecture full-stack compatible avec Google AI Studio Build.
+FRONTEND :
+•	React.
+•	TypeScript.
+•	Tailwind CSS.
+•	Lucide Icons.
+•	Recharts.
+•	React Router.
+•	Gestion d'état adaptée.
+•	Validation des formulaires.
+BACKEND :
+•	Node.js.
+•	TypeScript.
+•	API REST.
+•	Services modulaires.
+•	Validation Zod.
+•	Gestion centralisée des erreurs.
+•	Traitement asynchrone des recherches.
+•	Journalisation.
+BASE DE DONNÉES :
+•	Firebase Firestore.
+•	Firebase Authentication.
+•	Firebase Storage.
+INTELLIGENCE ARTIFICIELLE :
+•	Google Gemini API.
+•	Utilisation des modèles Gemini disponibles.
+•	Appels IA côté serveur uniquement.
+•	Réponses structurées.
+•	Gestion des erreurs.
+•	Limites de consommation.
+•	Gestion des quotas.
+DÉPLOIEMENT :
+•	Google AI Studio Build.
+•	Google Cloud Run.
+•	Firebase.
+•	Variables d'environnement.
+•	Secrets côté serveur.
+Ne pas exposer les clés API dans le frontend.
+Ne pas stocker les données commerciales uniquement dans localStorage.
+Toutes les données importantes doivent être enregistrées dans Firestore.
+Créer des services indépendants pour les fournisseurs externes afin de pouvoir remplacer une API sans réécrire toute l'application.
+================================================== 5. AUTHENTIFICATION ET ESPACE ADMINISTRATEUR
+Créer un espace administrateur privé.
+Fonctionnalités :
+•	Connexion e-mail.
+•	Connexion Google lorsque disponible.
+•	Déconnexion.
+•	Récupération de mot de passe.
+•	Protection des routes.
+•	Gestion des sessions.
+•	Contrôle des permissions.
+•	Journalisation des connexions.
+Le propriétaire de 3ADev Innovation est le premier administrateur.
+Créer une procédure sécurisée d'initialisation du premier administrateur.
+Ne jamais intégrer un mot de passe universel ou un compte administrateur accessible publiquement.
+Prévoir ultérieurement :
+•	Administrateurs.
+•	Commerciaux.
+•	Analystes.
+•	Collaborateurs avec permissions limitées.
+================================================== 6. DASHBOARD PRINCIPAL
+Créer un tableau de bord commercial avec des indicateurs calculés à partir des vraies données.
+Indicateurs :
+•	Total des entreprises découvertes.
+•	Total des prospects.
+•	Prospects qualifiés.
+•	Prospects prioritaires.
+•	Prospects à contacter.
+•	Demandes entrantes.
+•	Conversations WhatsApp enregistrées.
+•	E-mails envoyés.
+•	Réponses reçues.
+•	Devis envoyés.
+•	Négociations en cours.
+•	Clients gagnés.
+•	Valeur commerciale des opportunités.
+Graphiques :
+•	Prospects découverts par jour.
+•	Prospects par pays.
+•	Prospects par continent.
+•	Prospects par secteur.
+•	Répartition par statut.
+•	Évolution des demandes entrantes.
+•	Taux de conversion.
+•	Performance des campagnes.
+•	Sources de prospects les plus performantes.
+Filtres :
+•	Aujourd'hui.
+•	7 jours.
+•	30 jours.
+•	90 jours.
+•	Période personnalisée.
+Créer une section Activité récente :
+•	Nouveau prospect.
+•	Nouveau projet détecté.
+•	Analyse IA terminée.
+•	Prospect contacté.
+•	Réponse reçue.
+•	Nouveau devis.
+•	Nouveau client.
+Ne jamais afficher de statistiques fictives en production.
+Afficher des états vides lorsque la base ne contient pas encore de données.
+================================================== 7. HUNTER ENGINE — MOTEUR DE RECHERCHE MONDIAL
+Créer un moteur de recherche commercial avancé.
+Il doit pouvoir identifier :
+A. LES ENTREPRISES QUI RECHERCHENT ACTIVEMENT :
+•	Un développeur web.
+•	Un développeur mobile.
+•	Une agence informatique.
+•	Un prestataire informatique.
+•	Une entreprise de développement logiciel.
+•	Un partenaire technologique.
+•	Une agence e-commerce.
+•	Un développeur SaaS.
+•	Un spécialiste de l'automatisation.
+B. LES PROJETS ET DEMANDES :
+•	Création de site internet.
+•	Création de plateforme e-commerce.
+•	Développement d'application.
+•	Développement de logiciel.
+•	Refonte de site.
+•	Création de CRM.
+•	Automatisation d'activité.
+•	Intégration d'API.
+•	Développement d'une plateforme de réservation.
+•	Digitalisation d'une organisation.
+C. LES OPPORTUNITÉS :
+•	Appels d'offres informatiques.
+•	Demandes de devis.
+•	Publications de projets.
+•	Missions de développement.
+•	Recherche de sous-traitants.
+•	Recherche de partenaires.
+•	Offres de collaboration.
+•	Besoins de digitalisation.
+D. LES ENTREPRISES À FORT POTENTIEL :
+•	Entreprises sans site web identifié.
+•	Entreprises avec site web obsolète.
+•	Entreprises sans système de réservation visible.
+•	Commerces sans solution e-commerce identifiable.
+•	Organisations utilisant des processus manuels observables.
+•	Entreprises en croissance présentant des besoins numériques.
+Ne jamais considérer une hypothèse comme une demande confirmée.
+ 
+7.1. INTERFACE DE RECHERCHE
+Créer une page Hunter avec :
+•	Recherche libre en langage naturel.
+•	Sélection du pays.
+•	Sélection du continent.
+•	Sélection de la ville.
+•	Sélection du secteur.
+•	Sélection du service recherché.
+•	Sélection du type d'opportunité.
+•	Date de publication.
+•	Budget facultatif.
+•	Langue.
+•	Niveau d'intention d'achat.
+•	Sources.
+•	Nombre maximal de résultats.
+Exemple de recherche :
+« Trouve 50 entreprises en France qui recherchent actuellement un prestataire pour développer leur site e-commerce. »
+Autre exemple :
+« Identifie des cliniques au Sénégal qui ont besoin d'une solution de gestion de rendez-vous. »
+Autre exemple :
+« Recherche des appels d'offres de développement web en Afrique francophone. »
+Le moteur doit transformer la demande en critères structurés.
+ 
+7.2. CONNECTEURS DE RECHERCHE
+Créer des connecteurs indépendants pour :
+1.	Brave Search API.
+2.	Tavily API.
+3.	Google Places API.
+4.	Répertoires professionnels autorisés.
+5.	Sources publiques d'appels d'offres.
+6.	Sites officiels d'entreprises.
+7.	Sites publics de demandes de prestations.
+8.	Sources publiques de recrutement informatique.
+9.	API de données d'entreprises disposant de licences adaptées.
+Chaque connecteur doit disposer de :
+•	Service backend.
+•	Configuration.
+•	Statut.
+•	Historique.
+•	Limites d'utilisation.
+•	Quotas.
+•	Gestion des erreurs.
+•	Documentation.
+Ne pas dépendre d'une seule source.
+Ne pas inventer de données si une API est indisponible.
+Afficher « Configuration requise » lorsque les identifiants sont absents.
+Ne pas contourner les CAPTCHA, restrictions techniques ou conditions d'utilisation des sites.
+Respecter les licences et conditions des fournisseurs.
+ 
+7.3. PROCESSUS DE RECHERCHE
+Pour chaque recherche :
+1.	Interpréter les critères.
+2.	Construire des requêtes adaptées.
+3.	Interroger les sources connectées.
+4.	Récupérer les résultats.
+5.	Normaliser les données.
+6.	Détecter les doublons.
+7.	Conserver les URL sources.
+8.	Conserver les dates.
+9.	Vérifier la pertinence.
+10.	Analyser avec Gemini.
+11.	Calculer le score.
+12.	Enregistrer dans Firestore.
+13.	Afficher les résultats.
+Gérer :
+•	Pagination.
+•	Limites API.
+•	Erreurs réseau.
+•	Reprises contrôlées.
+•	Recherche partielle.
+•	Temps d'attente.
+•	Historique des recherches.
+Créer un système de recherche manuelle et programmée.
+================================================== 8. ACTIVE BUYING INTENT — DÉTECTION DES INTENTIONS D'ACHAT
+Créer un module prioritaire nommé Active Buying Intent.
+Sa mission est de trouver des personnes et des entreprises qui ont déjà exprimé publiquement un besoin.
+Exemples de signaux :
+•	« We are looking for a web development agency. »
+•	« We need a developer to build our application. »
+•	« Recherche prestataire pour création de site internet. »
+•	« Request for proposal for software development. »
+•	« Looking for an e-commerce development company. »
+•	« Recherche développeur freelance pour projet. »
+Le système doit rechercher ces intentions en français et en anglais, et prévoir l'extension à d'autres langues.
+Pour chaque signal :
+•	Identifier l'entreprise.
+•	Retrouver la publication originale.
+•	Vérifier sa date.
+•	Identifier le projet.
+•	Extraire le besoin.
+•	Déterminer le service correspondant.
+•	Chercher les coordonnées professionnelles accessibles.
+•	Identifier le canal de contact approprié.
+•	Évaluer la fraîcheur.
+•	Évaluer la fiabilité.
+•	Générer une fiche d'opportunité.
+Prioriser les demandes actives par rapport aux simples entreprises susceptibles d'avoir un besoin.
+Ne pas prétendre qu'une entreprise cherche un prestataire si aucune preuve ne le confirme.
+================================================== 9. AI INTELLIGENCE ENGINE — HUNTER AI
+Créer une intelligence artificielle intégrée utilisant Gemini.
+Nom : Hunter AI.
+Elle doit analyser les informations réelles récupérées par le moteur.
+ 
+9.1. ANALYSE DES ENTREPRISES
+Analyser :
+•	Nom.
+•	Activité.
+•	Secteur.
+•	Pays.
+•	Site internet.
+•	Présence numérique.
+•	Services.
+•	Informations publiques.
+•	Signaux commerciaux.
+•	Besoins potentiels.
+Produire une synthèse claire.
+ 
+9.2. ANALYSE DES BESOINS
+Identifier :
+•	Besoin explicite.
+•	Besoin probable.
+•	Problème technique observable.
+•	Opportunité commerciale.
+•	Service 3ADev correspondant.
+•	Niveau de certitude.
+Toujours expliquer les preuves utilisées.
+ 
+9.3. DIAGNOSTIC NUMÉRIQUE
+Lorsque le site web est accessible, analyser :
+•	Disponibilité.
+•	HTTPS.
+•	Métadonnées.
+•	Compatibilité mobile observable.
+•	Présence de formulaire.
+•	Présence de fonctionnalités e-commerce.
+•	Présence de système de réservation visible.
+•	Performance web lorsque mesurable.
+•	Éléments techniques accessibles publiquement.
+Ne pas réaliser de tests intrusifs.
+Ne pas prétendre identifier des problèmes invisibles.
+ 
+9.4. RECOMMANDATION COMMERCIALE
+Pour chaque prospect, générer :
+•	Résumé de l'entreprise.
+•	Besoin.
+•	Preuve.
+•	Niveau de confiance.
+•	Service à proposer.
+•	Argument commercial.
+•	Proposition de valeur.
+•	Message personnalisé.
+•	Canal recommandé.
+•	Prochaine action.
+ 
+9.5. ASSISTANT CONVERSATIONNEL
+Créer un assistant capable de comprendre les commandes suivantes :
+« Trouve-moi 30 entreprises en France qui recherchent un développeur web. »
+« Cherche des entreprises au Canada qui souhaitent développer une application mobile. »
+« Recherche des appels d'offres de création de plateformes e-commerce. »
+« Trouve des cliniques en Afrique qui recherchent une solution informatique. »
+« Quels sont les meilleurs prospects découverts aujourd'hui ? »
+« Analyse cette entreprise et explique-moi ce que je peux lui vendre. »
+« Prépare un e-mail professionnel pour ce prospect. »
+« Rédige un message WhatsApp adapté à cette entreprise. »
+« Quels prospects dois-je contacter en priorité ? »
+L'assistant doit utiliser les vraies données disponibles dans Firestore et le moteur de recherche.
+Ne jamais inventer des résultats pour satisfaire une commande.
+================================================== 10. LEAD SCORING — NOTATION INTELLIGENTE
+Créer une note sur 100.
+Pondération :
+•	Intention d'achat : 30 points.
+•	Correspondance avec les services : 25 points.
+•	Signal commercial récent : 15 points.
+•	Budget ou projet identifiable : 10 points.
+•	Coordonnées professionnelles vérifiables : 10 points.
+•	Fiabilité de la source : 10 points.
+Classification :
+80–100 : priorité élevée.
+60–79 : prospect intéressant.
+40–59 : à approfondir.
+0–39 : faible priorité.
+Afficher les détails du score.
+Distinguer :
+•	Score commercial.
+•	Fiabilité des informations.
+•	Niveau de confiance de l'analyse IA.
+Une entreprise ne doit pas recevoir automatiquement une bonne note simplement parce qu'elle est grande ou possède un site web.
+================================================== 11. CRM — GESTION DES PROSPECTS
+Créer un CRM complet.
+Chaque fiche prospect doit contenir :
+•	Identifiant.
+•	Nom de l'entreprise.
+•	Pays.
+•	Ville.
+•	Secteur.
+•	Site web.
+•	Description.
+•	E-mail professionnel.
+•	Téléphone.
+•	WhatsApp lorsqu'il est disponible.
+•	Source.
+•	URL originale.
+•	Date de découverte.
+•	Date de publication.
+•	Besoin identifié.
+•	Service recommandé.
+•	Score.
+•	Niveau de confiance.
+•	Statut.
+•	Notes.
+•	Historique des interactions.
+•	Prochaine relance.
+Statuts :
+1.	Nouveau.
+2.	À analyser.
+3.	Qualifié.
+4.	À contacter.
+5.	Contacté.
+6.	Réponse reçue.
+7.	Discussion en cours.
+8.	Devis envoyé.
+9.	Négociation.
+10.	Client gagné.
+11.	Perdu.
+12.	À relancer.
+Fonctionnalités :
+•	Recherche instantanée.
+•	Filtres avancés.
+•	Tri.
+•	Pagination.
+•	Ajout manuel.
+•	Modification.
+•	Suppression avec confirmation.
+•	Archivage.
+•	Détection des doublons.
+•	Fusion des fiches.
+•	Export CSV.
+•	Historique commercial.
+Créer une vue tableau et une vue Kanban.
+================================================== 12. FICHE PROSPECT DÉTAILLÉE
+Créer une page individuelle pour chaque prospect.
+Sections :
+A. Informations générales.
+B. Présentation de l'entreprise.
+C. Présence numérique.
+D. Opportunité détectée.
+E. Analyse Hunter AI.
+F. Score commercial.
+G. Sources et preuves.
+H. Coordonnées.
+I. Historique des communications.
+J. Notes commerciales.
+K. Actions recommandées.
+Boutons :
+•	Analyser avec Hunter AI.
+•	Générer un e-mail.
+•	Préparer WhatsApp.
+•	Ouvrir le site.
+•	Ouvrir la source originale.
+•	Modifier le statut.
+•	Ajouter une note.
+•	Programmer une relance.
+•	Exporter la fiche.
+================================================== 13. WHATSAPP — CONTACT DES CLIENTS
+Créer un module de communication WhatsApp.
+ 
+13.1. CONTACT DIRECT
+Pour chaque prospect possédant un numéro professionnel :
+•	Afficher le numéro.
+•	Normaliser le format international.
+•	Vérifier la cohérence du numéro.
+•	Ne pas prétendre confirmer son inscription sur WhatsApp sans vérification réelle.
+•	Générer un lien wa.me.
+•	Préparer un message personnalisé.
+•	Ouvrir WhatsApp.
+Exemple :
+https://wa.me/NUMERO?text=MESSAGE_ENCODE
+Le message doit être adapté à l'entreprise et à son besoin.
+Enregistrer :
+•	Date de préparation.
+•	Date d'ouverture du lien lorsque disponible.
+•	Statut de contact déclaré par l'administrateur.
+•	Résultat de la conversation.
+Ne pas déclarer qu'un message a été envoyé simplement parce que WhatsApp a été ouvert.
+ 
+13.2. WHATSAPP BUSINESS CLOUD API
+Créer un connecteur officiel WhatsApp Business Cloud API.
+Prévoir :
+•	Configuration du compte professionnel.
+•	Access token.
+•	Phone Number ID.
+•	Webhook.
+•	Vérification du webhook.
+•	Réception des messages.
+•	Historique des conversations.
+•	Réponses entrantes.
+•	Notifications.
+•	Statuts des messages.
+•	Modèles de messages autorisés.
+L'IA pourra aider à préparer les réponses.
+Ne jamais envoyer des messages publicitaires non sollicités.
+Respecter les règles de WhatsApp, les consentements et les fenêtres de communication.
+================================================== 14. E-MAIL — COMMUNICATION COMMERCIALE
+Créer un système complet d'e-mail professionnel.
+Utiliser Resend ou un fournisseur équivalent.
+Fonctionnalités :
+•	Configuration de l'expéditeur.
+•	Vérification du domaine.
+•	Génération par Gemini.
+•	Messages personnalisés.
+•	Prévisualisation.
+•	Modification.
+•	Validation.
+•	Envoi individuel.
+•	Historique.
+•	Statut d'envoi.
+•	Réception des réponses via webhook ou boîte connectée.
+•	Gestion des erreurs.
+•	Désinscription.
+•	Liste de suppression.
+Créer des modèles :
+•	Première prise de contact.
+•	Proposition de partenariat.
+•	Réponse à une demande de devis.
+•	Présentation d'une solution.
+•	Relance commerciale.
+•	Réponse à un appel d'offres.
+Les e-mails doivent être courts, professionnels, contextualisés et personnalisés.
+Éviter les messages génériques.
+Prévoir des limites d'envoi et des contrôles anti-spam.
+Ne pas envoyer automatiquement sans autorisation appropriée.
+================================================== 15. INBOUND — ACQUISITION DES CLIENTS
+Créer un site public intégré à 3ADev Client Hunter.
+Domaine configurable : leads.3adev-innovation.com
+Pages :
+•	Accueil.
+•	Services.
+•	Solutions.
+•	Secteurs.
+•	Réalisations.
+•	À propos.
+•	Demander un devis.
+•	Décrire mon projet.
+•	Contact.
+•	Politique de confidentialité.
+Message principal :
+« Votre entreprise a un défi numérique ? Nous construisons la solution. »
+Présenter les services de 3ADev Innovation.
+Créer deux boutons principaux :
+« Décrire mon projet »
+« Contacter sur WhatsApp »
+Prévoir un référencement SEO international.
+Configurer :
+•	Balises SEO.
+•	Métadonnées.
+•	Sitemap.
+•	Robots.txt.
+•	URLs propres.
+•	Open Graph.
+•	Données structurées adaptées.
+•	Pages multilingues.
+•	Optimisation mobile.
+•	Performance web.
+================================================== 16. FORMULAIRE INTELLIGENT DE DEMANDE
+Créer un formulaire de demande de prestation.
+Champs :
+•	Nom.
+•	Prénom.
+•	Entreprise.
+•	Pays.
+•	Ville.
+•	E-mail.
+•	Numéro de téléphone.
+•	WhatsApp.
+•	Secteur d'activité.
+•	Type de prestation.
+•	Description détaillée du problème.
+•	Budget estimatif facultatif.
+•	Délai souhaité.
+•	Pièces jointes.
+•	Consentement au traitement des données.
+Types de demandes :
+•	Site web.
+•	E-commerce.
+•	Application mobile.
+•	Application web.
+•	Logiciel.
+•	Automatisation.
+•	Refonte.
+•	Maintenance.
+•	Autre.
+Au moment de la soumission :
+1.	Valider les champs.
+2.	Vérifier le format des coordonnées.
+3.	Contrôler les pièces jointes.
+4.	Limiter les soumissions abusives.
+5.	Enregistrer dans Firestore.
+6.	Générer un identifiant.
+7.	Créer une fiche prospect.
+8.	Notifier l'administrateur.
+9.	Afficher une confirmation.
+10.	Proposer un contact WhatsApp.
+Ne jamais exposer les demandes des clients publiquement.
+================================================== 17. GESTION DES DEMANDES ENTRANTES
+Créer une page Inquiries.
+Afficher :
+•	Identifiant.
+•	Nom.
+•	Entreprise.
+•	Pays.
+•	E-mail.
+•	WhatsApp.
+•	Projet.
+•	Budget.
+•	Date.
+•	Statut.
+Actions :
+•	Consulter.
+•	Télécharger les fichiers autorisés.
+•	Analyser avec Gemini.
+•	Résumer le besoin.
+•	Générer une proposition.
+•	Répondre par e-mail.
+•	Contacter par WhatsApp.
+•	Convertir en prospect.
+•	Convertir en opportunité.
+•	Archiver.
+Prévoir les statuts :
+•	Nouvelle demande.
+•	En analyse.
+•	Besoin clarifié.
+•	Contacté.
+•	Devis à préparer.
+•	Devis envoyé.
+•	Négociation.
+•	Acceptée.
+•	Refusée.
+•	Terminée.
+================================================== 18. CAMPAGNES DE RECHERCHE
+Créer un système de campagnes de prospection.
+Exemples :
+•	Cliniques en France recherchant des solutions numériques.
+•	Agences immobilières au Bénin.
+•	Entreprises agroalimentaires en Afrique.
+•	PME au Canada recherchant des applications web.
+•	Organisations recherchant des logiciels de gestion.
+Chaque campagne comprend :
+•	Nom.
+•	Description.
+•	Pays.
+•	Continent.
+•	Secteur.
+•	Type de besoin.
+•	Sources.
+•	Langue.
+•	Date de début.
+•	Fréquence.
+•	Limite de résultats.
+•	Statut.
+•	Résultats.
+•	Score moyen.
+•	Nombre de prospects qualifiés.
+Permettre :
+•	Création.
+•	Modification.
+•	Démarrage.
+•	Pause.
+•	Arrêt.
+•	Duplication.
+•	Suppression.
+•	Comparaison des performances.
+Distinguer les campagnes de recherche des campagnes d'envoi de messages.
+================================================== 19. AUTOMATISATION ET TÂCHES PROGRAMMÉES
+Créer un moteur d'automatisation.
+Fonctionnalités :
+•	Recherche planifiée.
+•	Recherche quotidienne.
+•	Recherche hebdomadaire.
+•	Traitement en arrière-plan.
+•	Analyse IA.
+•	Mise à jour des prospects.
+•	Détection des doublons.
+•	Notifications.
+•	Rappels.
+•	Vérification des connecteurs.
+•	Surveillance des quotas.
+Créer une interface permettant de configurer les horaires et les limites.
+Prévoir :
+•	File d'attente.
+•	Relance contrôlée des tâches échouées.
+•	Journal d'exécution.
+•	Verrouillage des tâches concurrentes.
+•	Idempotence.
+•	Limitation des dépenses.
+Ne jamais lancer des recherches illimitées.
+================================================== 20. ASSISTANT COMMERCIAL INTELLIGENT
+Créer un espace Sales Assistant.
+Il doit utiliser Hunter AI pour :
+•	Analyser les prospects.
+•	Déterminer les arguments commerciaux.
+•	Préparer les e-mails.
+•	Préparer les messages WhatsApp.
+•	Rédiger les propositions commerciales.
+•	Préparer les devis.
+•	Identifier les objections.
+•	Suggérer des relances.
+•	Résumer les conversations.
+•	Recommander les actions prioritaires.
+L'administrateur peut sélectionner un prospect et demander :
+« Comment puis-je obtenir ce contrat ? »
+L'IA doit répondre à partir des informations réelles du prospect.
+Créer une interface conversationnelle professionnelle avec historique.
+================================================== 21. NOTIFICATIONS
+Créer les notifications suivantes :
+•	Nouveau prospect.
+•	Nouveau prospect prioritaire.
+•	Nouvelle demande entrante.
+•	Nouvelle réponse e-mail.
+•	Nouveau message WhatsApp.
+•	Nouvelle opportunité.
+•	Analyse IA terminée.
+•	Relance à effectuer.
+•	Erreur API.
+•	Échec de recherche.
+•	Nouveau client gagné.
+Prévoir :
+•	Notifications internes.
+•	Notifications e-mail.
+•	Préférences utilisateur.
+•	Marquage comme lu.
+•	Historique.
+================================================== 22. ANALYTICS ET PERFORMANCE COMMERCIALE
+Créer une page Analytics.
+Indicateurs :
+•	Nombre de prospects découverts.
+•	Nombre de prospects qualifiés.
+•	Nombre de demandes entrantes.
+•	Taux de qualification.
+•	Taux de réponse.
+•	Taux de conversion.
+•	Nombre de devis.
+•	Nombre de contrats gagnés.
+•	Valeur des contrats.
+•	Performance par pays.
+•	Performance par secteur.
+•	Performance par source.
+•	Performance par campagne.
+Les statistiques doivent être calculées à partir des données réelles.
+Ne pas confondre ouverture d'un lien WhatsApp, envoi d'un message et réception d'une réponse.
+================================================== 23. PARAMÈTRES ET INTÉGRATIONS
+Créer une page Settings complète.
+Sections :
+A. Profil 3ADev Innovation.
+B. Logo et identité visuelle.
+C. Services proposés.
+D. Pays ciblés.
+E. Langues.
+F. Adresse e-mail.
+G. Numéro WhatsApp.
+H. Gemini API.
+I. Brave Search API.
+J. Tavily API.
+K. Google Places API.
+L. Resend.
+M. WhatsApp Business Cloud API.
+N. Firebase.
+O. Quotas et budgets.
+P. Confidentialité.
+Q. Sécurité.
+R. Notifications.
+Chaque intégration doit avoir :
+•	État connecté ou non connecté.
+•	Configuration.
+•	Bouton de test.
+•	Message d'erreur.
+•	Date de dernière vérification.
+Les clés doivent être stockées exclusivement dans les secrets sécurisés du backend.
+Ne jamais enregistrer les secrets dans Firestore en texte brut.
+================================================== 24. STRUCTURE DE LA BASE DE DONNÉES
+Créer les collections Firestore :
+users companies leads lead_contacts lead_sources lead_analyses campaigns campaign_results inquiries inquiry_attachments interactions email_messages whatsapp_conversations follow_ups notifications integrations search_jobs search_logs audit_logs settings consents suppression_requests service_catalog website_audits
+Définir les champs, types, relations logiques et index.
+Prévoir :
+•	Identifiants uniques.
+•	Timestamps.
+•	Historique.
+•	Statuts.
+•	Sources.
+•	Traçabilité.
+•	Contrôle d'accès.
+Créer des règles de sécurité Firestore.
+Seuls les administrateurs autorisés peuvent consulter les données commerciales.
+Les visiteurs publics peuvent uniquement soumettre les formulaires prévus.
+Interdire la lecture publique des prospects et des demandes clients.
+================================================== 25. SÉCURITÉ ET CONFORMITÉ
+Implémenter :
+•	HTTPS.
+•	Validation serveur.
+•	Protection XSS.
+•	Protection contre les injections.
+•	Protection CSRF lorsque nécessaire.
+•	Limitation des requêtes.
+•	Authentification.
+•	Autorisations.
+•	Vérification des webhooks.
+•	Protection des fichiers.
+•	Journalisation.
+•	Sauvegardes.
+•	Gestion des erreurs.
+•	Gestion des suppressions.
+•	Conservation limitée des données.
+Respecter les législations applicables, notamment le RGPD lorsque pertinent.
+Ne pas collecter de données sensibles.
+Ne pas utiliser de données personnelles sans base légale appropriée.
+Ne pas contourner les protections des sites.
+Prévoir :
+•	Gestion des consentements.
+•	Opposition à la prospection.
+•	Désinscription.
+•	Liste de suppression.
+•	Suppression des données sur demande.
+•	Traçabilité des sources.
+Ne pas envoyer de messages commerciaux massifs non sollicités.
+================================================== 26. PAGES ET ROUTES DE L'APPLICATION
+ESPACE ADMINISTRATEUR :
+/login /dashboard /hunter /hunter/results /hunter/history /leads /leads/:id /companies /campaigns /campaigns/:id /inquiries /inquiries/:id /crm /kanban /assistant /messages /notifications /analytics /integrations /settings /settings/profile /settings/services /settings/security /settings/api
+ESPACE PUBLIC :
+/public /public/services /public/solutions /public/about /public/projects /public/request-project /public/contact /public/privacy /public/thank-you
+Créer toutes les pages.
+Ne pas laisser de routes vides.
+================================================== 27. TESTS FONCTIONNELS
+Créer et exécuter des tests pour :
+•	Authentification.
+•	Protection des routes.
+•	Permissions.
+•	Création d'entreprise.
+•	Création de prospect.
+•	Détection des doublons.
+•	Lead scoring.
+•	Recherche réelle.
+•	Gestion des quotas.
+•	Gestion des erreurs.
+•	Analyse Gemini.
+•	Formulaire public.
+•	Upload de fichiers.
+•	Enregistrement Firestore.
+•	Préparation d'e-mail.
+•	Envoi d'e-mail.
+•	Génération de lien WhatsApp.
+•	Réception des webhooks.
+•	Export CSV.
+•	Notifications.
+•	Responsivité.
+Créer un environnement de démonstration séparé.
+Les données fictives doivent porter une mention DEMO.
+Ne jamais mélanger les données fictives et les prospects réels.
+================================================== 28. CRITÈRES DE VALIDATION
+L'application ne sera considérée comme fonctionnelle que si elle réussit les tests suivants :
+TEST 1 : Lancer une recherche réelle d'entreprises en France.
+Résultat attendu : des entreprises vérifiables avec leurs sources.
+TEST 2 : Rechercher des demandes de développement web au Canada.
+Résultat attendu : des publications et opportunités réelles lorsqu'elles sont disponibles.
+TEST 3 : Analyser un prospect avec Gemini.
+Résultat attendu : une analyse argumentée fondée sur les informations disponibles.
+TEST 4 : Enregistrer un prospect.
+Résultat attendu : données persistantes après déconnexion et reconnexion.
+TEST 5 : Soumettre le formulaire public.
+Résultat attendu : nouvelle demande enregistrée et notification administrateur.
+TEST 6 : Cliquer sur WhatsApp.
+Résultat attendu : ouverture du bon numéro avec message prérempli.
+TEST 7 : Envoyer un e-mail.
+Résultat attendu : confirmation du fournisseur et historique enregistré.
+TEST 8 : Relancer une campagne.
+Résultat attendu : absence de doublons et historique conservé.
+================================================== 29. ORDRE DE CONSTRUCTION
+Construire le produit progressivement.
+PHASE 1 : Architecture, interface, authentification, Firebase et dashboard.
+PHASE 2 : CRM, gestion des entreprises, prospects et statuts.
+PHASE 3 : Hunter Engine et connecteurs de recherche.
+PHASE 4 : Active Buying Intent et détection des projets.
+PHASE 5 : Gemini, analyse des besoins et scoring.
+PHASE 6 : Formulaire public, acquisition entrante et notifications.
+PHASE 7 : WhatsApp et e-mail.
+PHASE 8 : Assistant commercial et campagnes.
+PHASE 9 : Automatisation, analytics et tâches programmées.
+PHASE 10 : Sécurité, tests et déploiement.
+Ne pas essayer de simuler les phases non terminées.
+================================================== 30. EXIGENCES DE QUALITÉ
+Chaque bouton doit avoir une fonction réelle.
+Chaque formulaire doit être validé.
+Chaque donnée doit être persistante.
+Chaque recherche doit interroger une source réelle.
+Chaque prospect doit conserver sa provenance.
+Chaque analyse IA doit être associée à des données vérifiables.
+Chaque action commerciale doit être historisée.
+Chaque message doit avoir un statut honnête.
+Chaque page doit être responsive.
+Chaque erreur doit être gérée.
+Chaque intégration doit afficher son état réel.
+Prévoir une documentation d'installation, de configuration et de déploiement.
+Ne pas déclarer le produit terminé tant que les tests critiques ne sont pas passés.
+================================================== 31. OBJECTIF FINAL
+Je veux que 3ADev Client Hunter devienne le département commercial numérique propriétaire de 3ADev Innovation.
+Je veux pouvoir ouvrir mon application, saisir :
+« Trouve-moi les entreprises qui recherchent actuellement un développeur web dans le monde. »
+Le système devra alors rechercher dans les sources connectées, récupérer les véritables opportunités, identifier les entreprises, analyser les besoins, classer les résultats et enregistrer les prospects.
+Je veux également que les entreprises puissent découvrir 3ADev Innovation, expliquer leurs problèmes, demander un devis et me contacter directement par WhatsApp ou e-mail.
+Je veux une plateforme qui travaille avec des données réelles, qui ne fabrique pas de prospects, qui utilise réellement l'intelligence artificielle et qui puisse évoluer vers un système commercial international.
+COMMENCE MAINTENANT PAR CONSTRUIRE L'APPLICATION FULL-STACK.
+Ne te contente pas de m'expliquer ce que tu pourrais développer.
+Crée les fichiers, écris le code, configure l'architecture, construis les pages, connecte les services disponibles et exécute les tests.
+À chaque étape, indique les éléments réellement terminés, les intégrations qui nécessitent une configuration externe et les tests qui restent à effectuer.
+Le livrable final doit être une application web professionnelle, sécurisée, évolutive et exploitable par 3ADev Innovation.
+

@@ -1,0 +1,630 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Authenticated platform user profile",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["admin", "commercial", "analyst", "viewer"] },
+        "language": { "type": "string", "enum": ["fr", "en"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "createdAt", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Trusted admin role registry",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "role": { "type": "string", "enum": ["admin", "commercial", "analyst"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "createdAt"]
+    },
+    "Company": {
+      "title": "Company",
+      "description": "Discovered business entity",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "country": { "type": "string", "maxLength": 100 },
+        "continent": { "type": "string", "maxLength": 80 },
+        "city": { "type": "string", "maxLength": 100 },
+        "sector": { "type": "string", "maxLength": 120 },
+        "website": { "type": "string", "maxLength": 500 },
+        "description": { "type": "string", "maxLength": 3000 },
+        "source": { "type": "string", "maxLength": 120 },
+        "sourceUrl": { "type": "string", "maxLength": 1000 },
+        "isDemo": { "type": "boolean" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "country", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Lead": {
+      "title": "Lead",
+      "description": "Commercial prospect and opportunity",
+      "type": "object",
+      "properties": {
+        "companyId": { "type": "string", "maxLength": 128 },
+        "companyName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "country": { "type": "string", "maxLength": 100 },
+        "continent": { "type": "string", "maxLength": 80 },
+        "city": { "type": "string", "maxLength": 100 },
+        "sector": { "type": "string", "maxLength": 120 },
+        "website": { "type": "string", "maxLength": 500 },
+        "description": { "type": "string", "maxLength": 4000 },
+        "email": { "type": "string", "maxLength": 200 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "whatsapp": { "type": "string", "maxLength": 40 },
+        "source": { "type": "string", "maxLength": 120 },
+        "originalUrl": { "type": "string", "maxLength": 1000 },
+        "publishedDate": { "type": "string", "maxLength": 64 },
+        "identifiedNeed": { "type": "string", "maxLength": 1000 },
+        "recommendedService": { "type": "string", "maxLength": 200 },
+        "opportunityType": { "type": "string", "maxLength": 120 },
+        "buyingIntentLevel": { "type": "string", "enum": ["confirmé", "probable", "potentiel"] },
+        "score": { "type": "number" },
+        "confidenceLevel": { "type": "number" },
+        "sourceReliability": { "type": "number" },
+        "estimatedValue": { "type": "number" },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Nouveau",
+            "À analyser",
+            "Qualifié",
+            "À contacter",
+            "Contacté",
+            "Réponse reçue",
+            "Discussion en cours",
+            "Devis envoyé",
+            "Négociation",
+            "Client gagné",
+            "Perdu",
+            "À relancer"
+          ]
+        },
+        "notes": { "type": "string", "maxLength": 5000 },
+        "nextFollowUp": { "type": "string", "maxLength": 64 },
+        "archived": { "type": "boolean" },
+        "isDemo": { "type": "boolean" },
+        "tags": { "type": "array" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["companyName", "country", "status", "score", "createdBy", "createdAt", "updatedAt"]
+    },
+    "LeadContact": {
+      "title": "LeadContact",
+      "description": "Contact person for a lead",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "fullName": { "type": "string", "maxLength": 160 },
+        "role": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "maxLength": 200 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "whatsapp": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["leadId", "fullName", "createdAt"]
+    },
+    "LeadSource": {
+      "title": "LeadSource",
+      "description": "Verified provenance URL and snippet for a lead",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "connector": { "type": "string", "maxLength": 100 },
+        "url": { "type": "string", "maxLength": 1000 },
+        "title": { "type": "string", "maxLength": 300 },
+        "snippet": { "type": "string", "maxLength": 2000 },
+        "publishedAt": { "type": "string", "maxLength": 64 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["leadId", "connector", "url", "createdAt"]
+    },
+    "LeadAnalysis": {
+      "title": "LeadAnalysis",
+      "description": "Hunter AI structured Gemini analysis for a lead",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 3000 },
+        "explicitNeed": { "type": "string", "maxLength": 1500 },
+        "probableNeed": { "type": "string", "maxLength": 1500 },
+        "observableIssues": { "type": "array" },
+        "recommendedService": { "type": "string", "maxLength": 200 },
+        "salesArgument": { "type": "string", "maxLength": 2000 },
+        "valueProposition": { "type": "string", "maxLength": 2000 },
+        "personalizedEmailDraft": { "type": "string", "maxLength": 4000 },
+        "personalizedWhatsappDraft": { "type": "string", "maxLength": 2000 },
+        "recommendedChannel": { "type": "string", "maxLength": 60 },
+        "nextAction": { "type": "string", "maxLength": 500 },
+        "evidence": { "type": "array" },
+        "confidence": { "type": "number" },
+        "scoreBreakdown": { "type": "object" },
+        "totalScore": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["leadId", "summary", "recommendedService", "totalScore", "createdAt"]
+    },
+    "Campaign": {
+      "title": "Campaign",
+      "description": "Outbound prospecting search campaign",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "country": { "type": "string", "maxLength": 100 },
+        "continent": { "type": "string", "maxLength": 80 },
+        "sector": { "type": "string", "maxLength": 120 },
+        "needType": { "type": "string", "maxLength": 160 },
+        "sources": { "type": "array" },
+        "language": { "type": "string", "maxLength": 20 },
+        "frequency": { "type": "string", "enum": ["manuel", "quotidien", "hebdomadaire"] },
+        "resultLimit": { "type": "number" },
+        "status": { "type": "string", "enum": ["brouillon", "active", "en pause", "terminée"] },
+        "resultsCount": { "type": "number" },
+        "qualifiedCount": { "type": "number" },
+        "avgScore": { "type": "number" },
+        "lastRunAt": { "type": "string", "maxLength": 64 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "country", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "CampaignResult": {
+      "title": "CampaignResult",
+      "description": "Link between a campaign run and discovered lead",
+      "type": "object",
+      "properties": {
+        "campaignId": { "type": "string", "maxLength": 128 },
+        "leadId": { "type": "string", "maxLength": 128 },
+        "companyName": { "type": "string", "maxLength": 200 },
+        "score": { "type": "number" },
+        "sourceUrl": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["campaignId", "leadId", "createdAt"]
+    },
+    "Inquiry": {
+      "title": "Inquiry",
+      "description": "Inbound client project request",
+      "type": "object",
+      "properties": {
+        "referenceCode": { "type": "string", "maxLength": 40 },
+        "lastName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "firstName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "company": { "type": "string", "maxLength": 200 },
+        "country": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "city": { "type": "string", "maxLength": 100 },
+        "email": { "type": "string", "minLength": 3, "maxLength": 200 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "whatsapp": { "type": "string", "maxLength": 40 },
+        "sector": { "type": "string", "maxLength": 120 },
+        "serviceType": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "minLength": 10, "maxLength": 5000 },
+        "estimatedBudget": { "type": "string", "maxLength": 120 },
+        "desiredTimeline": { "type": "string", "maxLength": 120 },
+        "consentAccepted": { "type": "boolean" },
+        "aiSummary": { "type": "string", "maxLength": 3000 },
+        "aiProposal": { "type": "string", "maxLength": 5000 },
+        "convertedLeadId": { "type": "string", "maxLength": 128 },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Nouvelle demande",
+            "En analyse",
+            "Besoin clarifié",
+            "Contacté",
+            "Devis à préparer",
+            "Devis envoyé",
+            "Négociation",
+            "Acceptée",
+            "Refusée",
+            "Terminée"
+          ]
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceCode", "lastName", "firstName", "country", "email", "serviceType", "description", "consentAccepted", "status", "createdAt", "updatedAt"]
+    },
+    "InquiryAttachment": {
+      "title": "InquiryAttachment",
+      "description": "Metadata for an inquiry attachment",
+      "type": "object",
+      "properties": {
+        "inquiryId": { "type": "string", "maxLength": 128 },
+        "fileName": { "type": "string", "maxLength": 255 },
+        "mimeType": { "type": "string", "maxLength": 120 },
+        "sizeBytes": { "type": "number" },
+        "storageUrl": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["inquiryId", "fileName", "mimeType", "sizeBytes", "createdAt"]
+    },
+    "Interaction": {
+      "title": "Interaction",
+      "description": "Commercial interaction history log",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "channel": { "type": "string", "enum": ["email", "whatsapp", "phone", "meeting", "note", "ai"] },
+        "direction": { "type": "string", "enum": ["outbound", "inbound", "internal"] },
+        "summary": { "type": "string", "maxLength": 3000 },
+        "outcome": { "type": "string", "maxLength": 200 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["leadId", "channel", "direction", "summary", "createdBy", "createdAt"]
+    },
+    "EmailMessage": {
+      "title": "EmailMessage",
+      "description": "Outbound or inbound commercial email record",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "toEmail": { "type": "string", "maxLength": 200 },
+        "fromEmail": { "type": "string", "maxLength": 200 },
+        "subject": { "type": "string", "maxLength": 300 },
+        "body": { "type": "string", "maxLength": 10000 },
+        "templateType": { "type": "string", "maxLength": 100 },
+        "provider": { "type": "string", "maxLength": 60 },
+        "providerMessageId": { "type": "string", "maxLength": 200 },
+        "status": { "type": "string", "enum": ["brouillon", "envoyé", "échoué", "répondu"] },
+        "errorMessage": { "type": "string", "maxLength": 500 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["toEmail", "subject", "body", "status", "createdBy", "createdAt"]
+    },
+    "WhatsappConversation": {
+      "title": "WhatsappConversation",
+      "description": "WhatsApp preparation, click log, or Cloud API message",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "phoneNumber": { "type": "string", "maxLength": 40 },
+        "normalizedE164": { "type": "string", "maxLength": 40 },
+        "messageText": { "type": "string", "maxLength": 4000 },
+        "waMeUrl": { "type": "string", "maxLength": 5000 },
+        "mode": { "type": "string", "enum": ["wa_me", "cloud_api"] },
+        "status": { "type": "string", "enum": ["préparé", "lien_ouvert", "envoyé_api", "réponse_reçue", "échoué"] },
+        "outcome": { "type": "string", "maxLength": 300 },
+        "openedAt": { "type": "string", "maxLength": 64 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["phoneNumber", "messageText", "mode", "status", "createdBy", "createdAt"]
+    },
+    "FollowUp": {
+      "title": "FollowUp",
+      "description": "Scheduled follow-up reminder",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "companyName": { "type": "string", "maxLength": 200 },
+        "dueDate": { "type": "string", "maxLength": 64 },
+        "channel": { "type": "string", "enum": ["email", "whatsapp", "phone", "meeting"] },
+        "note": { "type": "string", "maxLength": 1000 },
+        "completed": { "type": "boolean" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["leadId", "dueDate", "channel", "completed", "createdBy", "createdAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "System and commercial notifications",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "new_lead",
+            "priority_lead",
+            "new_inquiry",
+            "email_reply",
+            "whatsapp_message",
+            "new_opportunity",
+            "ai_complete",
+            "follow_up_due",
+            "api_error",
+            "search_failed",
+            "client_won"
+          ]
+        },
+        "title": { "type": "string", "maxLength": 200 },
+        "message": { "type": "string", "maxLength": 1000 },
+        "relatedId": { "type": "string", "maxLength": 128 },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["type", "title", "message", "read", "createdAt"]
+    },
+    "Integration": {
+      "title": "Integration",
+      "description": "Connector metadata and status (never stores raw secrets)",
+      "type": "object",
+      "properties": {
+        "key": { "type": "string", "maxLength": 80 },
+        "name": { "type": "string", "maxLength": 120 },
+        "connected": { "type": "boolean" },
+        "lastCheckedAt": { "type": "string", "maxLength": 64 },
+        "lastError": { "type": "string", "maxLength": 500 },
+        "dailyQuotaLimit": { "type": "number" },
+        "dailyUsage": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["key", "name", "connected", "updatedAt"]
+    },
+    "SearchJob": {
+      "title": "SearchJob",
+      "description": "Hunter Engine prospecting job",
+      "type": "object",
+      "properties": {
+        "query": { "type": "string", "maxLength": 1000 },
+        "country": { "type": "string", "maxLength": 100 },
+        "continent": { "type": "string", "maxLength": 80 },
+        "city": { "type": "string", "maxLength": 100 },
+        "sector": { "type": "string", "maxLength": 120 },
+        "service": { "type": "string", "maxLength": 160 },
+        "opportunityType": { "type": "string", "maxLength": 120 },
+        "intentMode": { "type": "string", "enum": ["active_intent", "discovery", "hybrid"] },
+        "language": { "type": "string", "maxLength": 20 },
+        "maxResults": { "type": "number" },
+        "sourcesUsed": { "type": "array" },
+        "resultsCount": { "type": "number" },
+        "status": { "type": "string", "enum": ["en cours", "terminé", "partiel", "échoué"] },
+        "errorMessage": { "type": "string", "maxLength": 500 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["query", "status", "createdBy", "createdAt"]
+    },
+    "SearchLog": {
+      "title": "SearchLog",
+      "description": "Connector execution log per search job",
+      "type": "object",
+      "properties": {
+        "jobId": { "type": "string", "maxLength": 128 },
+        "connector": { "type": "string", "maxLength": 100 },
+        "status": { "type": "string", "enum": ["ok", "config_required", "error"] },
+        "count": { "type": "number" },
+        "message": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["jobId", "connector", "status", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Security and activity audit trail",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 200 },
+        "action": { "type": "string", "maxLength": 120 },
+        "targetCollection": { "type": "string", "maxLength": 80 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "details": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "action", "createdAt"]
+    },
+    "Setting": {
+      "title": "Setting",
+      "description": "Application and brand configuration",
+      "type": "object",
+      "properties": {
+        "companyName": { "type": "string", "maxLength": 160 },
+        "slogan": { "type": "string", "maxLength": 300 },
+        "publicDomain": { "type": "string", "maxLength": 200 },
+        "contactEmail": { "type": "string", "maxLength": 200 },
+        "whatsappDisplay": { "type": "string", "maxLength": 40 },
+        "whatsappCountryCode": { "type": "string", "maxLength": 10 },
+        "whatsappE164": { "type": "string", "maxLength": 40 },
+        "defaultLanguage": { "type": "string", "enum": ["fr", "en"] },
+        "themeMode": { "type": "string", "enum": ["dark", "light"] },
+        "targetCountries": { "type": "array" },
+        "dailySearchQuota": { "type": "number" },
+        "dailyAiQuota": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["companyName", "contactEmail", "whatsappDisplay", "updatedAt"]
+    },
+    "Consent": {
+      "title": "Consent",
+      "description": "GDPR consent record",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 200 },
+        "purpose": { "type": "string", "maxLength": 200 },
+        "accepted": { "type": "boolean" },
+        "sourcePath": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "purpose", "accepted", "createdAt"]
+    },
+    "SuppressionRequest": {
+      "title": "SuppressionRequest",
+      "description": "Opt-out or GDPR deletion request",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 200 },
+        "reason": { "type": "string", "maxLength": 1000 },
+        "requestType": { "type": "string", "enum": ["unsubscribe", "delete_data"] },
+        "processed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "requestType", "processed", "createdAt"]
+    },
+    "ServiceCatalogItem": {
+      "title": "ServiceCatalogItem",
+      "description": "3ADev commercialized service",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "nameEn": { "type": "string", "maxLength": 200 },
+        "category": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 1500 },
+        "active": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "active", "sortOrder", "updatedAt"]
+    },
+    "WebsiteAudit": {
+      "title": "WebsiteAudit",
+      "description": "Non-intrusive public website diagnostic",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "maxLength": 128 },
+        "url": { "type": "string", "maxLength": 1000 },
+        "reachable": { "type": "boolean" },
+        "https": { "type": "boolean" },
+        "httpStatus": { "type": "number" },
+        "responseTimeMs": { "type": "number" },
+        "title": { "type": "string", "maxLength": 300 },
+        "hasMetaDescription": { "type": "boolean" },
+        "hasViewportMeta": { "type": "boolean" },
+        "hasContactForm": { "type": "boolean" },
+        "hasEcommerceSignals": { "type": "boolean" },
+        "hasBookingSignals": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["leadId", "url", "reachable", "https", "createdAt"]
+    },
+    "AssistantThread": {
+      "title": "AssistantThread",
+      "description": "Sales Assistant chat history",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 200 },
+        "leadId": { "type": "string", "maxLength": 128 },
+        "messages": { "type": "array" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "messages", "createdBy", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Authenticated user profiles"
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Authorized administrator registry"
+    },
+    "/companies/{companyId}": {
+      "schema": { "$ref": "#/entities/Company" },
+      "description": "Discovered target companies"
+    },
+    "/leads/{leadId}": {
+      "schema": { "$ref": "#/entities/Lead" },
+      "description": "Prospects and commercial opportunities"
+    },
+    "/lead_contacts/{contactId}": {
+      "schema": { "$ref": "#/entities/LeadContact" },
+      "description": "Verified contacts associated with leads"
+    },
+    "/lead_sources/{sourceId}": {
+      "schema": { "$ref": "#/entities/LeadSource" },
+      "description": "Original URLs and provenance records"
+    },
+    "/lead_analyses/{analysisId}": {
+      "schema": { "$ref": "#/entities/LeadAnalysis" },
+      "description": "Hunter AI structured analyses"
+    },
+    "/campaigns/{campaignId}": {
+      "schema": { "$ref": "#/entities/Campaign" },
+      "description": "Outbound prospecting campaigns"
+    },
+    "/campaign_results/{resultId}": {
+      "schema": { "$ref": "#/entities/CampaignResult" },
+      "description": "Leads discovered by campaigns"
+    },
+    "/inquiries/{inquiryId}": {
+      "schema": { "$ref": "#/entities/Inquiry" },
+      "description": "Inbound client project requests"
+    },
+    "/inquiry_attachments/{attachmentId}": {
+      "schema": { "$ref": "#/entities/InquiryAttachment" },
+      "description": "Attached file metadata for inbound inquiries"
+    },
+    "/interactions/{interactionId}": {
+      "schema": { "$ref": "#/entities/Interaction" },
+      "description": "Lead communication and commercial timeline"
+    },
+    "/email_messages/{emailId}": {
+      "schema": { "$ref": "#/entities/EmailMessage" },
+      "description": "Sent and drafted emails"
+    },
+    "/whatsapp_conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/WhatsappConversation" },
+      "description": "WhatsApp link preparations and Cloud API logs"
+    },
+    "/follow_ups/{followUpId}": {
+      "schema": { "$ref": "#/entities/FollowUp" },
+      "description": "Scheduled follow-up reminders"
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "Admin alerts and notifications"
+    },
+    "/integrations/{integrationId}": {
+      "schema": { "$ref": "#/entities/Integration" },
+      "description": "Integration status and quotas (no secrets)"
+    },
+    "/search_jobs/{jobId}": {
+      "schema": { "$ref": "#/entities/SearchJob" },
+      "description": "Hunter Engine execution jobs"
+    },
+    "/search_logs/{logId}": {
+      "schema": { "$ref": "#/entities/SearchLog" },
+      "description": "Per-connector search logs"
+    },
+    "/audit_logs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Security and activity audit logs"
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/Setting" },
+      "description": "Company profile and global platform configuration"
+    },
+    "/consents/{consentId}": {
+      "schema": { "$ref": "#/entities/Consent" },
+      "description": "GDPR consent logs"
+    },
+    "/suppression_requests/{requestId}": {
+      "schema": { "$ref": "#/entities/SuppressionRequest" },
+      "description": "Opt-out and data deletion requests"
+    },
+    "/service_catalog/{serviceId}": {
+      "schema": { "$ref": "#/entities/ServiceCatalogItem" },
+      "description": "Commercialized 3ADev services"
+    },
+    "/website_audits/{auditId}": {
+      "schema": { "$ref": "#/entities/WebsiteAudit" },
+      "description": "Non-intrusive digital diagnostics"
+    },
+    "/assistant_threads/{threadId}": {
+      "schema": { "$ref": "#/entities/AssistantThread" },
+      "description": "Sales Assistant AI chat history"
+    }
+  }
+}
